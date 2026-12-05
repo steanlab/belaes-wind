@@ -1,0 +1,21 @@
+{
+  "title": "belaes-wind: Educational Wind Plume Simulation for Belarusian NPP",
+  "upload_type": "software",
+  "description": "Educational web-based simulation visualizing atmospheric transport trajectories from the Belarusian Nuclear Power Plant using live Open-Meteo wind data and Leaflet.",
+  "creators": [
+    {
+      "name": "Besarab, Siarhei",
+      "affiliation": "Independent Researcher / LAB-66",
+      "orcid": "0000-0002-7474-9044"
+    }
+  ],
+  "keywords": [
+    "nuclear safety",
+    "atmospheric dispersion",
+    "simulation",
+    "belarus",
+    "open-meteo",
+    "leaflet"
+  ],
+  "access_right": "open"
+}
