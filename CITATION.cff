@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Where the wind blows from the Belarusian NPP: Plume simulation (belaes-wind)"
+message: "If you use this simulation or dataset in your work, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: Besarab
+    given-names: Siarhei
+    orcid: "https://orcid.org/0000-0002-7474-9044"
+abstract: "Interactive citizen-science web simulation mapping potential emergency radionuclide release plumes from the Belarusian Nuclear Power Plant (BelNPP) using live Open-Meteo wind data, estimating affected cities and arrival times."
+repository-code: "https://github.com/steanlab/belaes-wind"
+url: "https://steanlab.github.io/belaes-wind/"
+license: MIT
+keywords:
+  - nuclear-safety
+  - citizen-science
+  - plume-simulation
+  - belnpp
+  - open-meteo
+  - radiation-monitoring
+# version: "1.0.0"
+# date-released: "2026-12-30"
